@@ -1,0 +1,10 @@
+{
+  "id" : "f97978d4-7011-4852-a517-2b9497bd5467",
+  "nome" : "jose",
+  "email" : "jose@",
+  "cpf" : "0555555555",
+  "matricula" : "001",
+  "salario" : 1000.0,
+  "dataAdmissao" : "1980-06-23",
+  "vinculoProfissional" : "TRAINEE"
+}
